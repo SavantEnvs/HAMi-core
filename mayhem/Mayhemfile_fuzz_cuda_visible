@@ -1,0 +1,9 @@
+project: savantenvs/HAMi-core
+target: fuzz_cuda_visible
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_cuda_visible/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_cuda_visible
+    libfuzzer: true
+    timeout: 10

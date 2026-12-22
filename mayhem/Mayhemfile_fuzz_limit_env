@@ -1,0 +1,9 @@
+project: savantenvs/HAMi-core
+target: fuzz_limit_env
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_limit_env/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_limit_env
+    libfuzzer: true
+    timeout: 10

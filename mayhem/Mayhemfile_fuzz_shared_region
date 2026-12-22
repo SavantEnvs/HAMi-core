@@ -1,0 +1,9 @@
+project: savantenvs/HAMi-core
+target: fuzz_shared_region
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_shared_region/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_shared_region
+    libfuzzer: true
+    timeout: 10
